@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="es-AR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no"><meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="Papá Noel"><meta name="theme-color" content="#060a1c">
+<title>Papá Noel dormilón</title><link rel="icon" href="icono.svg"><link rel="apple-touch-icon" href="icono.png">
+<style>
+@font-face{font-family:Fredoka;src:url(fredoka-latin-700-normal.woff2) format('woff2');font-weight:700 900}
+*{box-sizing:border-box;margin:0;-webkit-tap-highlight-color:transparent;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+html,body{height:100%;overflow:hidden;background:#060a1c;color:#fff;font-family:Fredoka,system-ui,sans-serif;touch-action:none;overscroll-behavior:none}
+#cv{position:fixed;inset:0;width:100%;height:100%;display:block;touch-action:none}
+#tapa{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:2.4vmin;padding:0 0 max(5vmin,env(safe-area-inset-bottom));background:linear-gradient(#0000 45%,#060a1ccc)}
+#tapa.lisa{justify-content:center;background:#060a1c}
+button{font:inherit;color:inherit;border:0;cursor:pointer;touch-action:manipulation}
+#dale{background:linear-gradient(#ff5a5f,#d11a30);border:.8vmin solid #ffe08a;border-radius:99vmin;font-size:max(30px,8.4vmin);padding:.28em 1em .34em;box-shadow:0 1.4vmin 0 #7c0c1b,0 3vmin 6vmin #000a}#dale:active{transform:translateY(1vmin);box-shadow:0 .4vmin 0 #7c0c1b}#dale[disabled]{filter:grayscale(.7);opacity:.75}
+#nota{font-size:max(14px,3vmin);text-align:center;max-width:90vw;line-height:1.35;text-shadow:0 2px 6px #000}
+#menu{position:fixed;left:max(8px,env(safe-area-inset-left));top:max(8px,env(safe-area-inset-top));display:none;gap:8px;align-items:center;flex-wrap:wrap;max-width:96vw}
+#puntos{width:44px;height:44px;border-radius:50%;background:#0006;font-size:22px;line-height:1;opacity:.38}
+#ops{display:none;gap:8px;flex-wrap:wrap}#menu.ab #ops{display:flex}#menu.ab #puntos{opacity:1}#ops button{background:#111a44e8;border:2px solid #ffffff55;border-radius:14px;min-height:44px;padding:6px 14px;font-size:17px}#ops button.si{background:#1b8a4b}
+#girar{display:none}body.parado #girar{display:block}
+</style></head>
+<body><canvas id="cv"></canvas>
+<div id="menu"><button id="puntos" aria-label="Opciones para el adulto">•••</button><div id="ops"><button data-e="regalos">Regalos</button><button data-e="sueno">Se duerme</button><button data-e="cuarto">Gritos</button><button data-x="ya">Despertar ya</button><button data-e="salida">Final</button><button data-x="mic">Micrófono</button><button data-x="pant">Pantalla</button></div></div>
+<div id="tapa" class="lisa"><div id="nota">Cargando…</div><button id="dale" disabled>Empezar</button></div>
+<script src="arte.js"></script><script src="juego.js"></script><script src="inicio.js"></script></body></html>
